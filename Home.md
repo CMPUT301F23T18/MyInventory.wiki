@@ -4,7 +4,7 @@ Welcome to the MyInventory wiki!
 |Name | CCID|
 |---|---|
 |Jaber Chowdhury|jhchowdh|
-| | |
+|Sanket Lamba|Lamba2|
 | | |
 | | |
 | | |
