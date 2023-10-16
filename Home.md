@@ -6,7 +6,7 @@ Welcome to the MyInventory wiki!
 |Jaber Chowdhury|jhchowdh|
 |Sanket Lamba|Lamba2|
 |Riley Bide|BIDE|
-| | |
+|Maham Nadeem|maham1|
 | | |
 
 ## User interface Mockups
