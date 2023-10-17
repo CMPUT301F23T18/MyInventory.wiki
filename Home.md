@@ -7,7 +7,8 @@ Welcome to the MyInventory wiki!
 |Sanket Lamba|Lamba2|
 |Riley Bide|BIDE|
 |Maham Nadeem|maham1|
-| | |
+|Allen Obiacoro |nobiacor|
+|||
 
 ## User interface Mockups
 
