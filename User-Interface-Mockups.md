@@ -7,12 +7,12 @@
 | ![iPhone 14   15 Pro Max - 2](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/0fd7007b-dcc7-434d-a978-a5f041e3964b)
 |:--:| 
 **Login Screen**
-| This screen is the screen the user sees when they click on login from the Login/Sign up Screen. It allows the user to input their username and password.  The user can then login by clicking on the arrow. |
+| This screen is the screen the user sees when they click on login from the Login/Sign up Screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
 ![iPhone 14   15 Pro Max - 3](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/474f85ac-3e58-46af-a78e-e8acd8278962)
 |:--:| 
 **Sign up Screen**
-| This screen is the screen the user sees when they click on signup from the Login/Sign up Screen. It allows the user to input their name, email, and password. The user can then signup by clicking on the signup button. |
+| This screen is the screen the user sees when they click on signup from the Login/Sign up Screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
 ![iPhone 14   15 Pro Max - 4](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/8df4e0c4-aec1-47db-9919-6ae74e59f5f1)
 |:--:| 
