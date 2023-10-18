@@ -8,6 +8,7 @@ Welcome to the MyInventory wiki!
 |Riley Bide|BIDE|
 |Maham Nadeem|maham1|
 |Allen Obiacoro |nobiacor|
+|Pranav Mehra|pmehra1|
 |||
 
 ## Project Part 2
