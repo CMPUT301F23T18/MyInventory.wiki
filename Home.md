@@ -9,11 +9,10 @@ Welcome to the MyInventory wiki!
 |Maham Nadeem|maham1|
 |Allen Obiacoro |nobiacor|
 |Pranav Mehra|pmehra1|
-|||
 
 ## Project Part 2
 * [[User Interface Mockups | User-Interface-Mockups]]
-* CRC Cards
+* [[CRC Cards | CRC-Cards]]
 
 
 
