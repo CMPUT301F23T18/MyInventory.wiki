@@ -10,9 +10,9 @@ Welcome to the MyInventory wiki!
 |Allen Obiacoro |nobiacor|
 |||
 
-## User interface Mockups
-
-## CRC Cards
+## Project Part 2
+* [[User Interface Mockups | User-Interface-Mockups]]
+* CRC Cards
 
 
 
