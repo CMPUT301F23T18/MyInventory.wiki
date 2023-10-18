@@ -16,15 +16,18 @@
 
 ![iPhone 14   15 Pro Max - 4](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/8df4e0c4-aec1-47db-9919-6ae74e59f5f1)
 |:--:| 
-| Fill |
+**Item List Screen**
+| This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items |
 
 ![iPhone 14   15 Pro Max - 6](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/767fbc56-267f-4d55-93e9-4b1c7afaaa80)
 |:--:| 
-| Fill |
+**Add Item Screen**
+| From this screen a user can input all the information related to the item they wish to add. Additionally they can access the barcode scanner here as well before moving on to the photo selection screen |
 
 ![iPhone 14   15 Pro Max - 7](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/8f15c9f5-3e6d-4ea0-bf3f-6ce4b98a19d3)
 |:--:| 
-| Fill |
+**Photo Selection Screen**
+| From this screen a user can select photos from their camera roll as well as take photos to add to an item. Additionally a user can choose to return to the initial add item screen or continue to the tag selection screen |
 
 ![iPhone 14   15 Pro Max - 8](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7e9074dd-d471-4fe5-9766-293a1422dcd3)
 |:--:| 
