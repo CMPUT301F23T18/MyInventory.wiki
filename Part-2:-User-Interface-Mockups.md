@@ -48,10 +48,6 @@
 **Scan Barcode Screen**
 | The scan barcode screen enables the user to capture a product barcode from an image taken with the camera and provide a tailored product description from its associated product information. |
 
-![iPhone 14   15 Pro Max - 13](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/b76a3a8e-8883-4bad-adbe-0d705ef66ebc)
-|:--:|
-| Fill |
-
 ![iPhone 14   15 Pro Max - 14](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/89fbbc99-98c3-4480-af4e-9df8668da166)
 |:--:| 
 **Capture Photo Screen** 
