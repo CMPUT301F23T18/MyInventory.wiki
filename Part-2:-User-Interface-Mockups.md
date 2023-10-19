@@ -40,32 +40,36 @@
 | From this screen a user can select photos from their phone gallery to add for an item or choose to take a new picture for the item |
 
 ![iPhone 14   15 Pro Max - 11](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/9b298e2a-811f-4c28-a588-6f7147f177f4)
-|:--:| 
+|:--:|
 | Fill |
 
 ![iPhone 14   15 Pro Max - 12](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7cb6247b-ceff-49b8-a115-20ab53205c32)
-|:--:| 
-| Fill |
+|:--:|
+**Scan Barcode Screen**
+| The scan barcode screen enables the user to capture a product barcode from an image taken with the camera and provide a tailored product description from its associated product information. |
 
 ![iPhone 14   15 Pro Max - 13](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/b76a3a8e-8883-4bad-adbe-0d705ef66ebc)
-|:--:| 
+|:--:|
 | Fill |
 
 ![iPhone 14   15 Pro Max - 14](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/89fbbc99-98c3-4480-af4e-9df8668da166)
 |:--:| 
-| Fill |
+**Capture Photo Screen** 
+| The capture photo screen enables the user to take a photo using the camera from the app before it attaches it to the item. |
 
 ![iPhone 14   15 Pro Max - 15](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/ff87caaf-1bf2-4ea9-8a82-aadf297efdac)
 |:--:| 
 | Fill |
 
 ![iPhone 14   15 Pro Max - 16](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/ed3ef96c-c4fd-4402-89e9-cc0467591884)
-|:--:| 
-| Fill |
+|:--:|
+**Edit Tag Screen** 
+| The edit tag screen allows the user to select items and apply one or more tags to the selected items. |
 
 ![iphone](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/95bb71e2-74e2-44e3-a1de-cdb4b0a5758a)
 |:--:| 
-| Fill |
+**Edit an Item Screen** 
+| The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
 
 
 ## Story Board Use Case Flows
