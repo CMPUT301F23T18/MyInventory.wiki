@@ -37,12 +37,13 @@
 
 ![iPhone 14   15 Pro Max - 10](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/73c06391-fa14-4b6a-9d64-6961b6840d13)
 |:--:| 
-**Add Photos Screen**
-| From this screen a user can select photos from their phone gallery to add for an item or choose to take a new picture for the item |
+**Photo selection screen for existing item**
+| From this screen a user can select photos from their phone gallery to add to an existing item or choose to take a new picture for the item |
 
 ![iPhone 14   15 Pro Max - 11](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/9b298e2a-811f-4c28-a588-6f7147f177f4)
 |:--:|
-| Fill |
+**Edit text fields**
+| This screen allows the user to edit all the text fields |
 
 ![iPhone 14   15 Pro Max - 12](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7cb6247b-ceff-49b8-a115-20ab53205c32)
 |:--:|
@@ -53,10 +54,6 @@
 |:--:| 
 **Capture Photo Screen** 
 | The capture photo screen enables the user to take a photo using the camera from the app before it attaches it to the item. |
-
-![iPhone 14   15 Pro Max - 15](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/ff87caaf-1bf2-4ea9-8a82-aadf297efdac)
-|:--:| 
-| Fill |
 
 ![iPhone 14   15 Pro Max - 16](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/ed3ef96c-c4fd-4402-89e9-cc0467591884)
 |:--:|
