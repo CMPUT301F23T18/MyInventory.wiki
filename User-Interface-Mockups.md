@@ -31,11 +31,13 @@
 
 ![iPhone 14   15 Pro Max - 8](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7e9074dd-d471-4fe5-9766-293a1422dcd3)
 |:--:| 
-| Fill |
+**Add Tag Screen**
+| From this screen a user can add select tags for an item while also being able to create new tags. |
 
 ![iPhone 14   15 Pro Max - 10](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/73c06391-fa14-4b6a-9d64-6961b6840d13)
 |:--:| 
-| Fill |
+**Add Photos Screen**
+| From this screen a user can select photos from their phone gallery to add for an item or choose to take a new picture for the item |
 
 ![iPhone 14   15 Pro Max - 11](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/9b298e2a-811f-4c28-a588-6f7147f177f4)
 |:--:| 
