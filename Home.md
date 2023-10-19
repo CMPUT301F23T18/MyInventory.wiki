@@ -11,8 +11,8 @@ Welcome to the MyInventory wiki!
 |Pranav Mehra|pmehra1|
 
 ## Project Part 2
-* [[User Interface Mockups | User-Interface-Mockups]]
-* [[CRC Cards | CRC-Cards]]
+* [[User Interface Mockups | Part-2:-User-Interface-Mockups]]
+* [[CRC Cards | Part-2:-CRC-Cards]]
 
 
 
