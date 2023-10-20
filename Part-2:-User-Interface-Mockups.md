@@ -18,17 +18,17 @@
 ![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/468bc5ab-d4c7-4886-a7c4-af9326a2c72e)
 |:--:| 
 **Item List Screen**
-| This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items |
+| This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can also filter and sort the list. |
 
 ![iPhone 14   15 Pro Max - 6](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/767fbc56-267f-4d55-93e9-4b1c7afaaa80)
 |:--:| 
 **Add Item Screen**
-| From this screen a user can input all the information related to the item they wish to add. Additionally they can access the barcode scanner here as well before moving on to the photo selection screen |
+| From this screen a user can input all the information related to the item they wish to add. Additionally they can access the barcode scanner here as well before moving on to the photo selection screen. |
 
 ![iPhone 14   15 Pro Max - 7](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/8f15c9f5-3e6d-4ea0-bf3f-6ce4b98a19d3)
 |:--:| 
 **Photo Selection Screen**
-| From this screen a user can select photos from their camera roll as well as take photos to add to an item. Additionally a user can choose to return to the initial add item screen or continue to the tag selection screen |
+| From this screen a user can select photos from their camera roll as well as take photos to add to an item. Additionally a user can choose to return to the initial add item screen or continue to the tag selection screen. |
 
 ![iPhone 14   15 Pro Max - 8](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7e9074dd-d471-4fe5-9766-293a1422dcd3)
 |:--:| 
@@ -68,12 +68,12 @@
 ![Frame 1](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/65ce1052-45ac-4581-8253-79b8bf33e912)
 |:--:| 
 **Sorting the list** 
-| This screen shows how the list of items can be sorted according to value, tags, make, description, and Date. |
+| This screen shows how the list of items can be sorted according to value, tags, make, description, and date. |
 
 ![Frame 2](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/25e9a768-769d-48c2-9e3f-1e11f68802c4)
 |:--:| 
 **Filtering the list** 
-| This screen shows how the list of items can be filtered according to tags, make, description, and Date. |
+| This screen shows how the list of items can be filtered according to tags, make, description, and date. |
 
 
 ## Story Board Use Case Flows
