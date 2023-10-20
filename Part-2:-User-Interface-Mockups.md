@@ -74,4 +74,16 @@
 |:--:| 
 **Filtering the list** 
 | This screen shows how the list of items can be filtered according to tags, make, description, and Date. |
+
+
 ## Story Board Use Case Flows
+### Image: 
+![image](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/1cbba918-dd74-43a0-8db7-5af72d74d0eb)
+
+### Video demonstration:
+https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/badcc9b3-c19a-44d2-8ce4-5bc87cd86259
+
+### Figma link:
+https://www.figma.com/file/P2giGlLLDjsmJVfQNtKMCn/Untitled?type=design&node-id=0-1&mode=design&t=pLVpEYkOOoQcFYYm-0
+
+
