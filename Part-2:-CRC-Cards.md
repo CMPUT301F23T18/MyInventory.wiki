@@ -38,7 +38,6 @@
 |Responsibilities|Collaborators|
 |---|---|
 |Creates a new list to store user created tags|ItemDB |
-| | |
 
 ### TagsActivity
 |Responsibilities|Collaborators|
