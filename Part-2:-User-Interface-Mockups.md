@@ -1,20 +1,18 @@
 ## Story Board Screen Descriptions
 | ![iPhone 14   15 Pro Max - 1](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/fc9e6270-7081-47c6-b248-80b7b4e15400)
 |:--:| 
-**Login/Sign up Screen**
+**Start-up Screen**
 | This screen allows the user to select through a button either to login with an already existing account, sign up a new account, or login with their Google account. |
 
-| 
 ![Login Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/cd437a2c-3847-4187-8fa9-7d47ca586b15)
 |:--:| 
 **Login Screen**
-| This screen is the screen the user sees when they click on login from the Login/Sign up Screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
+| This screen is the screen the user sees when they click on login from the start-up screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
-| 
 ![Sign Up Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/17cdd8cf-bbf1-4760-ad77-84073fee21c6)
 |:--:| 
 **Sign up Screen**
-| This screen is the screen the user sees when they click on signup from the Login/Sign up Screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
+| This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
 
 ![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/468bc5ab-d4c7-4886-a7c4-af9326a2c72e)
