@@ -5,13 +5,13 @@
 | This screen allows the user to select through a button either to login with an already existing account, sign up a new account, or login with their Google account. |
 
 | 
-![Login Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/59412f3d-26bc-4d64-87c2-a1e8d152b039)
+![Login Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/cd437a2c-3847-4187-8fa9-7d47ca586b15)
 |:--:| 
 **Login Screen**
 | This screen is the screen the user sees when they click on login from the Login/Sign up Screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
 | 
-![Sign Up Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/050c655a-2374-4055-9221-28272f8a59aa)
+![Sign Up Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/17cdd8cf-bbf1-4760-ad77-84073fee21c6)
 |:--:| 
 **Sign up Screen**
 | This screen is the screen the user sees when they click on signup from the Login/Sign up Screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
@@ -47,12 +47,12 @@
 **Edit text fields**
 | This screen allows the user to edit all the text fields |
 
-![iPhone 14   15 Pro Max - 12](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/7cb6247b-ceff-49b8-a115-20ab53205c32)
+![Barcode Scan Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/859df2e7-138b-47bd-b1ed-963a0152bb92)
 |:--:|
 **Scan Barcode Screen**
 | The scan barcode screen enables the user to capture a product barcode from an image taken with the camera and provide a tailored product description from its associated product information. |
 
-![iPhone 14   15 Pro Max - 14](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/89fbbc99-98c3-4480-af4e-9df8668da166)
+![Camera Activity - New Item](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/aec21a90-ad39-4b97-81e1-428f9020fcf2)
 |:--:| 
 **Capture Photo Screen** 
 | The capture photo screen enables the user to take a photo using the camera from the app before it attaches it to the item. |
@@ -67,5 +67,13 @@
 **Edit an Item Screen** 
 | The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
 
+![Frame 1](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/65ce1052-45ac-4581-8253-79b8bf33e912)
+|:--:| 
+**Sorting the list** 
+| This screen shows how the list of items can be sorted according to value, tags, make, description, and Date. |
 
+![Frame 2](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/25e9a768-769d-48c2-9e3f-1e11f68802c4)
+|:--:| 
+**Filtering the list** 
+| This screen shows how the list of items can be filtered according to tags, make, description, and Date. |
 ## Story Board Use Case Flows
