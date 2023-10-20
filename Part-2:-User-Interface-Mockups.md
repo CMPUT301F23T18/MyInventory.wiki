@@ -4,12 +4,14 @@
 **Login/Sign up Screen**
 | This screen allows the user to select through a button either to login with an already existing account, sign up a new account, or login with their Google account. |
 
-| ![iPhone 14   15 Pro Max - 2](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/0fd7007b-dcc7-434d-a978-a5f041e3964b)
+| 
+![Login Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/59412f3d-26bc-4d64-87c2-a1e8d152b039)
 |:--:| 
 **Login Screen**
 | This screen is the screen the user sees when they click on login from the Login/Sign up Screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
-![iPhone 14   15 Pro Max - 3](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/474f85ac-3e58-46af-a78e-e8acd8278962)
+| 
+![Sign Up Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/050c655a-2374-4055-9221-28272f8a59aa)
 |:--:| 
 **Sign up Screen**
 | This screen is the screen the user sees when they click on signup from the Login/Sign up Screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
