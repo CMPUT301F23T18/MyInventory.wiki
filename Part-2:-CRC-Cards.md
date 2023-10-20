@@ -40,30 +40,35 @@
 |Creates a new list to store user created tags|ItemDB |
 | | |
 
-
+### TagsActivity
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
-
-|Responsibilities|Collaborators|
-|---|---|
-|   |   |
+| Displays all the tags created by the user |   |
+| Displays add button to type a tag name and add to tag list | TagList |
 |   |   |
 
+### AddTag
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
+| Enables the user to type in a tag name  |   |
+| Displays a save button to save tag user created  |   |
+
+### SelectTags
+|Responsibilities|Collaborators|
+|---|---|
+| Enables the user to select one or more tags to an item  | TagList  |
 |   |   |
 
+### Profile
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
+| Stores user’s created unique username |   |
 |   |   |
 
+### ProfileDB
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
+| Creates a unique username in the Firebase Firestore database  | Profile  |
 |   |   |
 
 |Responsibilities|Collaborators|
