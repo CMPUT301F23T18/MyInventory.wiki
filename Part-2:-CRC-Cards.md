@@ -11,11 +11,14 @@
 |Keeps pictures of the item|   |
 |Keeps tags for the item|   |
 
-
+### ItemDB
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Create a new item with description, make, model, serial number, estimated value, comment, pictures and tags in the Firebase Firestore database|Item|
+|Update the values of an item in the Firebase Firestore database|   |
+|Read the values of an item in the Firebase Firestore database| |
+|Delete an item in the Firebase Firestore database||
+
 
 |Responsibilities|Collaborators|
 |---|---|
