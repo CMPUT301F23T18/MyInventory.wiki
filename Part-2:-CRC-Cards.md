@@ -71,42 +71,48 @@
 | Creates a unique username in the Firebase Firestore database  | Profile  |
 |   |   |
 
+### ListViewActivity
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Displays the items in ItemDB   |ItemDB   |
+|Display a button to create and add another item to the list   |AddItemActivity   |
+|Display a button to filter the items of the list by tags or keywords |		|
+|Display a button to sort the items of the list by tags, date, description, make or estimated value||
+|Display the total estimated cost of all items in the list | ItemDB |
+|Each item of the list is clickable and will send direct user to a more detailed view of the item | ViewItemActivity |
 
+### PhotoGalleryActivity
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Display a list of photos attached to the current item   |   |
+|Display a button for taking pictures to attach to the item using the phone’s camera  |CameraActivity   |
+|Display a button for returning to the previous activity, either edit or add activity| AddItemActivity or EditItemActivity |
+|Display a button for continuing to the next activity, either the edit or add tags activity | AddTagsActivity or EditItemActivity |
 
+### SortFragment
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Display a pop-up for sorting the item list by different criteria   |   |
+|Sort list by user selected criteria, including tags, date, description, make or estimated value   | ItemDB   |
 
+### FilterFragment
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Display a pop-up for filtering the item list by different criteria   |   |
+|Filter list by user selected criteria, including tags, date, description or make   | ItemDB   |
 
+### CaptureActivity
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
+|Accesses the phone’s camera to take a picture   |   |
+|Allows user to save the photo to the relevant item   |ItemDB   |
 
+### EditActivity
 |Responsibilities|Collaborators|
 |---|---|
-|   |   |
-|   |   |
-
-|Responsibilities|Collaborators|
-|---|---|
-|   |   |
-|   |   |
-
-|Responsibilities|Collaborators|
-|---|---|
-|   |   |
-|   |   |
+|Displays Editable text boxes user can interact with to change the values of an item   |   |
+|Displays all the tags attached to the current item, user can click on a tag to remove it   |   |
+|Displays a button for adding additional tags to an item | |
+|Displays all the photos attached to the current item using a slideshow like system to view a single image at a time. User can select photos to remove | |
+|Displays a button for navigating to the photo gallery | PhotoGalleryActivity |
+|Displays a button for returning to the ListActivity | ListActivity |
