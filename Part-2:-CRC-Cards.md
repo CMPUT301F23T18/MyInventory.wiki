@@ -128,11 +128,15 @@
 | Displays a button for logging in using google authenticator | |
 
 ### LoginActivity
+|Responsibilities|Collaborators|
+|---|---|
 | retrieves a username and password from user | ListActivity |
 | compares the provided information against firebase to ensure the account exists | |
 | Displays a button for confirming log in information | |
 
 ### SignupActivity
+|Responsibilities|Collaborators|
+|---|---|
 | allows the user to create a username and password, as well as enter a email | ListActivity |
 | displays a confirm button that navigates the user to the listActivity and sends the provided information to the firebase | |
 
