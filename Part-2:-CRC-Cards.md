@@ -121,7 +121,7 @@
 | Get ahold of the Particular item to display it  | ItemDB |
 
 
-###CustomPictureAdapter
+### CustomPictureAdapter
 |Responsibilities|Collaborators|
 |---|---|
 | Get ahold of the particular photograph to display it | Item |
