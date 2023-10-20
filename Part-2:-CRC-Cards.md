@@ -9,6 +9,8 @@
 |Keeps the estimated value|   |
 |Keeps a comment on the item|   |
 |Keeps pictures of the item|   |
+|Keeps tags for the item|   |
+
 
 |Responsibilities|Collaborators|
 |---|---|
