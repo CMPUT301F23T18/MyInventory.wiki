@@ -114,3 +114,14 @@
 |Displays all the photos attached to the current item using a slideshow like system to view a single image at a time. User can select photos to remove | |
 |Displays a button for navigating to the photo gallery | |
 |Displays a button for returning to the ListActivity | |
+
+### CustomItemAdaptor
+|Responsibilities|Collaborators|
+|---|---|
+| Get ahold of the Particular item to display it  | ItemDB |
+
+
+###CustomPictureAdapter
+|Responsibilities|Collaborators|
+|---|---|
+| Get ahold of the particular photograph to display it | Item |
