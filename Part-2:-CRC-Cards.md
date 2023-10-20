@@ -44,7 +44,7 @@
 |Responsibilities|Collaborators|
 |---|---|
 | Displays all the tags created by the user | TagList |
-| Displays add button to type a tag name and add to tag list | TagList |
+| Displays add button to type a tag name and add to tag list |  |
 
 ### AddTag
 |Responsibilities|Collaborators|
