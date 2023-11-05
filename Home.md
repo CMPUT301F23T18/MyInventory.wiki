@@ -14,6 +14,11 @@ Welcome to the MyInventory wiki!
 * [[User Interface Mockups | Part-2:-User-Interface-Mockups]]
 * [[CRC Cards | Part-2:-CRC-Cards]]
 
+## Project Part 3
+* [[User Interface Mockups | Part-3:-User-Interface-Mockups]]
+* [[UML | Part-3:-UML]]
+
+
 
 
 
