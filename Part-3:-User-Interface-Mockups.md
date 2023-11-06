@@ -15,8 +15,7 @@
 | This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
 
-
-![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c50f7184-d26d-4dd1-a5e4-ec034d646851)
+![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/d90af037-ce2e-42fc-8834-51058793145f)
 |:--:| 
 **4) Item List Screen**
 | This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can also filter and sort the list. |
@@ -61,7 +60,7 @@
 **12) Edit Tag Screen** 
 | The edit tag screen allows the user to select items and apply one or more tags to the selected items. |
 
-![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/10ab2ee9-9963-4931-9049-316c2c13fcbe)
+![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c5d8a888-9836-48ff-8575-b2642659db53)
 |:--:| 
 **13) Edit an Item Screen** 
 | The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
