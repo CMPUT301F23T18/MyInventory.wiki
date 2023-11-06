@@ -16,7 +16,7 @@
 
 
 
-![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/e90bc62e-7ecc-463a-93ca-7938ce706349)
+![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c50f7184-d26d-4dd1-a5e4-ec034d646851)
 |:--:| 
 **4) Item List Screen**
 | This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can also filter and sort the list. |
@@ -61,7 +61,7 @@
 **12) Edit Tag Screen** 
 | The edit tag screen allows the user to select items and apply one or more tags to the selected items. |
 
-![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c50f7184-d26d-4dd1-a5e4-ec034d646851)
+![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/10ab2ee9-9963-4931-9049-316c2c13fcbe)
 |:--:| 
 **13) Edit an Item Screen** 
 | The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
