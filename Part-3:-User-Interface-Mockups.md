@@ -61,7 +61,7 @@
 **12) Edit Tag Screen** 
 | The edit tag screen allows the user to select items and apply one or more tags to the selected items. |
 
-![iphone](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/95bb71e2-74e2-44e3-a1de-cdb4b0a5758a)
+![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c50f7184-d26d-4dd1-a5e4-ec034d646851)
 |:--:| 
 **13) Edit an Item Screen** 
 | The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
