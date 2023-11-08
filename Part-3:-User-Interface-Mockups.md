@@ -4,12 +4,12 @@
 **1) Start-up Screen**
 | This screen allows the user to select through a button either to login with an already existing account, sign up a new account, or login with their Google account. |
 
-| ![2 Login Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/d0f86906-f067-4655-88eb-cedb3f5b8d11)
+![Login Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/ad7c02ce-c6d3-468d-a4e0-94987bb25c3c)
 |:--:| 
 **2) Login Screen**
 | This screen is the screen the user sees when they click on login from the start-up screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
-| ![3 Sign Up Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/62dfa00e-114c-4714-a562-e7edcfcb0c16)
+![Sign Up Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/24ad9acd-2cb8-4f87-aa32-0e584fa29c4f)
 |:--:| 
 **3) Sign up Screen**
 | This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
