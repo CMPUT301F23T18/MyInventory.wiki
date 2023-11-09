@@ -4,21 +4,20 @@
 **1) Start-up Screen**
 | This screen allows the user to select through a button either to login with an already existing account, sign up a new account, or login with their Google account. |
 
-![Login Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/ad7c02ce-c6d3-468d-a4e0-94987bb25c3c)
+| ![Login Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/ad7c02ce-c6d3-468d-a4e0-94987bb25c3c)
 |:--:| 
 **2) Login Screen**
 | This screen is the screen the user sees when they click on login from the start-up screen. It allows the user to login by inputting their username and password, and then clicking on the arrow to login. |
 
-![Sign Up Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/24ad9acd-2cb8-4f87-aa32-0e584fa29c4f)
+| ![Sign Up Activity (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/24ad9acd-2cb8-4f87-aa32-0e584fa29c4f)
 |:--:| 
 **3) Sign up Screen**
 | This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
-
-![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/d90af037-ce2e-42fc-8834-51058793145f)
+| ![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/7bf236f4-b149-48f2-aca7-5f53b3f35bc0)
 |:--:| 
 **4) Item List Screen**
-| This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can also filter and sort the list. |
+| This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can filter and sort the list, as well as add tags to items and delete items. |
 
 | ![5 New Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/3fac5098-58c9-4f1a-9893-121b18cf58cf)
 |:--:| 
@@ -60,10 +59,10 @@
 **12) Edit Tag Screen** 
 | The edit tag screen allows the user to select items and apply one or more tags to the selected items. |
 
-![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/c5d8a888-9836-48ff-8575-b2642659db53)
+| ![View Item Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/db4ea2bf-1e0c-4241-89d9-adfc1cb1472c)
 |:--:| 
 **13) Edit an Item Screen** 
-| The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. |
+| The edit item screen enables users to select an item, make edits, and modify all its details before saving the changes. The users can also delete the item. |
 
 | ![14 Frame 1](https://github.com/CMPUT301F23T18/MyInventory/assets/53193365/807c0c79-1bbc-41ff-94cb-52b1427a0e5d)
 |:--:| 
@@ -74,6 +73,16 @@
 |:--:| 
 **15) Filtering the list** 
 | This screen shows how the list of items can be filtered according to tags, make, description, and date. |
+
+| ![Delete Items Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/cdceac0d-4c37-4ea2-b34e-66f5cd3e0839)
+|:--:| 
+**16) Deleting Items** 
+| This deleting screen allows users to select items they want to delete. Users can select all items, unselect all items, or pick specific items to delete. The cross button allows them to exit from the deleting screen back to the list items screen. |
+
+| ![Delete Fragment](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/3d972e91-4d87-4bbf-afa2-c91d2d81971c)
+|:--:| 
+**17) Confirming Deletion of Items** 
+| This pop-up confirms if the user wants to delete the number of items selected. Clicking "YES" deletes the items and returns to the main list view, and clicking "NO" closes the pop-up. |
 
 
 ## Story Board Use Case Flows
