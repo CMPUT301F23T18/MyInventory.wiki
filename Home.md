@@ -17,6 +17,7 @@ Welcome to the MyInventory wiki!
 ## Project Part 3
 * [[User Interface Mockups | Part-3:-User-Interface-Mockups]]
 * [[UML | Part-3:-UML]]
+* [[Javadocs | Part-3:-Javadocs]]
 
 
 
