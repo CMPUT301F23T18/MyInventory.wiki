@@ -17,7 +17,7 @@ Welcome to the MyInventory wiki!
 ## Project Part 3
 * [[User Interface Mockups | Part-3:-User-Interface-Mockups]]
 * [[UML | Part-3:-UML]]
-* [[Javadocs | Part-3:-Javadocs]]
+* [Javadocs](https://cmput301f23t18.github.io/MyInventory/com/example/myinventoryapp/package-summary.html)
 
 
 
