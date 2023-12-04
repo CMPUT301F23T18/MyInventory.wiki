@@ -14,7 +14,7 @@
 **3) Sign up Screen**
 | This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
-| ![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/7bf236f4-b149-48f2-aca7-5f53b3f35bc0)
+|![Item List Activity (2) (1)](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/a815df77-7840-4050-8aed-6a4cbe2a0fe8)
 |:--:|
 **4) Item List Screen**
 | This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can filter and sort the list, as well as add tags to items and delete items. |
