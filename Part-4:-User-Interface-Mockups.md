@@ -15,7 +15,7 @@
 | This screen is the screen the user sees when they click on signup from the start-up screen. It allows the user to create an account by inputting their name, email, and password. The user can then register by clicking on the signup button. |
 
 | ![Item List Activity](https://github.com/CMPUT301F23T18/MyInventory/assets/67726907/7bf236f4-b149-48f2-aca7-5f53b3f35bc0)
-|:--:| 
+|:--:|
 **4) Item List Screen**
 | This screen is where a user can view all the items they have registered in the app. From here they can view/edit any item as well as add new items. They can filter and sort the list, as well as add tags to items and delete items. |
 
@@ -84,7 +84,10 @@
 **17) Confirming Deletion of Items** 
 | This pop-up confirms if the user wants to delete the number of items selected. Clicking "YES" deletes the items and returns to the main list view, and clicking "NO" closes the pop-up. |
 
-
+|![profile](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/a1c43ea9-b5c9-43e5-8364-1519a5bcbd37)
+|:--:|
+**18) Profile**
+| This is the Profile page for the user where you can go back and sign out from the account|
 ## Story Board Use Case Flows
 ### Image: 
 
