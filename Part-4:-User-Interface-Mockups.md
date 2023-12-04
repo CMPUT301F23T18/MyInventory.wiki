@@ -84,7 +84,7 @@
 **17) Confirming Deletion of Items** 
 | This pop-up confirms if the user wants to delete the number of items selected. Clicking "YES" deletes the items and returns to the main list view, and clicking "NO" closes the pop-up. |
 
-|![profile](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/a1c43ea9-b5c9-43e5-8364-1519a5bcbd37)
+|![profile](https://github.com/CMPUT301F23T18/MyInventory/assets/101916088/a055abae-6174-44ee-bb4f-cf0bf9250d95)
 |:--:|
 **18) Profile**
 | This is the Profile page for the user where you can go back and sign out from the account|
